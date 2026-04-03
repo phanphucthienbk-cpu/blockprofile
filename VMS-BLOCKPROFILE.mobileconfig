@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>HasRemovalPasscode</key>
+	<true/>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Restrictions</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.applicationaccess.cf59c94c-c3f2-4b0b-8795-731dcacb4a11</string>
+			<key>PayloadType</key>
+			<string>com.apple.applicationaccess</string>
+			<key>PayloadUUID</key>
+			<string>cf59c94c-c3f2-4b0b-8795-731dcacb4a11</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>allowUIConfigurationProfileInstallation</key>
+			<false/>
+			<key>allowVPNCreation</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Profile Removal Password</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.profileRemovalPassword.e9fc47bf-fc57-4713-a7a0-13b42cbecf67</string>
+			<key>PayloadType</key>
+			<string>com.apple.profileRemovalPassword</string>
+			<key>PayloadUUID</key>
+			<string>e9fc47bf-fc57-4713-a7a0-13b42cbecf67</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>RemovalPassword</key>
+			<string>050121</string>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>VMS-BLOCK PROFILE-0868034677</string>
+	<key>PayloadDisplayName</key>
+	<string>VMS-BLOCK PROFILE</string>
+	<key>PayloadIdentifier</key>
+	<string>iMazing-Profile-Editor.9b39991a-10c0-487c-a03b-0b6ef1051c7c</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>9b39991a-10c0-487c-a03b-0b6ef1051c7c</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
