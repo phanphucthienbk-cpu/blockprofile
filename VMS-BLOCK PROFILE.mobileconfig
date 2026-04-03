@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Restrictions</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.applicationaccess.4e7c87c2-38af-4bfe-9c8c-b8c4d16fd80e</string>
+			<key>PayloadType</key>
+			<string>com.apple.applicationaccess</string>
+			<key>PayloadUUID</key>
+			<string>4e7c87c2-38af-4bfe-9c8c-b8c4d16fd80e</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>allowUIConfigurationProfileInstallation</key>
+			<false/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>VMS-BLOCK PROFILE-0868034677</string>
+	<key>PayloadDisplayName</key>
+	<string>VMS-BLOCK PROFILE</string>
+	<key>PayloadIdentifier</key>
+	<string>iMazing-Profile-Editor.950b0740-6615-47d4-9fb3-234a1edb266d</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>950b0740-6615-47d4-9fb3-234a1edb266d</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
